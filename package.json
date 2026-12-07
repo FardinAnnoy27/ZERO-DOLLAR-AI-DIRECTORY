@@ -1,0 +1,26 @@
+{
+  "name": "zero-dollar-ai-stack",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "prebuild": "node scripts/extract-catalog.mjs",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "extract:catalog": "node scripts/extract-catalog.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "typescript": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0"
+  }
+}

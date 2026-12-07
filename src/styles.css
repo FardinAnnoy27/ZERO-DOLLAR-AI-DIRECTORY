@@ -1,0 +1,9 @@
+html, body, #root { margin: 0; min-width: 320px; min-height: 100%; background: #06080d; }
+body { overflow-x: hidden; }
+.prototype-frame {
+  display: block;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  border: 0;
+}
