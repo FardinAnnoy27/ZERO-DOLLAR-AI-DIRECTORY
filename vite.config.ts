@@ -1,7 +1,6 @@
 import { defineConfig, type Plugin } from 'vite';
-import { readFileSync } from 'node:fs';
-import { resolve } from 'node:path';
 import react from '@vitejs/plugin-react';
+import { PROTOTYPE_HTML } from './src/data/prototypeMarkup';
 
 const legacyPrototype = '0_ai_stack_zero_dollar_ai_tool_directory_stack_builder.html';
 
@@ -11,14 +10,14 @@ function preservePrototype(): Plugin {
     configureServer(server) {
       server.middlewares.use(`/${legacyPrototype}`, (_request, response) => {
         response.setHeader('Content-Type', 'text/html; charset=utf-8');
-        response.end(readFileSync(resolve(process.cwd(), legacyPrototype)));
+        response.end(PROTOTYPE_HTML);
       });
     },
     generateBundle() {
       this.emitFile({
         type: 'asset',
         fileName: legacyPrototype,
-        source: readFileSync(resolve(process.cwd(), legacyPrototype)),
+        source: PROTOTYPE_HTML,
       });
     },
   };

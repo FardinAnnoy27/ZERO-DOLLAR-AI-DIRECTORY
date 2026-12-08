@@ -1,4 +1,4 @@
-/* Generated from 0_ai_stack_zero_dollar_ai_tool_directory_stack_builder.html; do not edit by hand. */
+/* Generated from src/data/prototypeMarkup.ts; do not edit by hand. */
 
 export const PAID_SUBSCRIPTIONS = [
       {
